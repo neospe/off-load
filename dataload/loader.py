@@ -119,8 +119,8 @@ def relabel(files=None, local=LOCAL, silent=True):
             data_corr = pd.read_csv(path, delimiter=',', index_col=0)  # index = tweet_id    
 
         for i, row in data_corr.iterrows():
-            text = row[0].rstrip()
-            label_str = row[2]
+            text = row.iloc[0].rstrip()
+            label_str = row.iloc[2]
             
             if text == '':
                 if silent == False:
@@ -550,8 +550,8 @@ def en_hate2(files=None, local=LOCAL, silent=True):
 
     data = []
     for i, row in txts_df.iterrows():
-        text = row[8].rstrip()
-        tweet_id = row[5]
+        text = row.iloc[8].rstrip()
+        tweet_id = row.iloc[5]
         label_str = labels_df.loc[tweet_id].values[0]
 
         if label_str=='racism' or label_str=='sexism':  # exclude noisy labels
@@ -600,17 +600,17 @@ def en_hate3(files=None, local=LOCAL, silent=True):
 
     data = []
     for i, row in labels_df.iterrows():
-        label_str = row[4]
+        label_str = row.iloc[4]
 
         if local == False:
-            text_path = files[1]+'/'+str(row[0])+'.txt'
+            text_path = files[1]+'/'+str(row.iloc[0])+'.txt'
             query = {'filename': {'$regex': text_path+'$'}} 
             grid_out = fs.find_one(query)
             f = StringIO(grid_out.read().decode())
             text = f.readline()
             f.close()
         else:
-            text_path = files[1]+'/'+str(row[0])+'.txt'
+            text_path = files[1]+'/'+str(row.iloc[0])+'.txt'
             with open(text_path, 'r', encoding='utf-8') as f:
                 text = f.readline()
 
@@ -681,8 +681,8 @@ def en_hate4(files=None, local=LOCAL, silent=True):
 
     data = []
     for i, row in txts_df.iterrows():
-        text = row[16].rstrip()
-        tweet_id = row[5]
+        text = row.iloc[16].rstrip()
+        tweet_id = row.iloc[5]
         label_str = labels_df.loc[tweet_id].values[0]
 
         if not isinstance(label_str, str):
@@ -710,8 +710,8 @@ def en_hate4(files=None, local=LOCAL, silent=True):
         data.append(post)
 
     for i, row in data_corr.iterrows():
-        text = row[0].rstrip()
-        label_str = row[2]
+        text = row.iloc[0].rstrip()
+        label_str = row.iloc[2]
 
         if text == '':
             if silent == False:
@@ -739,7 +739,7 @@ def en_delft(PATHS):
     
     for i, row in train_df.iterrows():
         post={}
-        text = row[0]
+        text = row.iloc[0]
         #text = clean_str(text)
         #text = text.replace('\n\n\n', '|LBR|')
         #text = text.replace('\n\n', '|LBR|')
@@ -817,8 +817,8 @@ def en_offense19(files=None, local=LOCAL, silent=True):
     
     data = []
     for i, row in txts_df.iterrows():
-        text = row[0].rstrip()
-        label_str = row[1]
+        text = row.iloc[0].rstrip()
+        label_str = row.iloc[1]
         
         if label_str == 'OFF':  # omit the offensive class, the corrected data is loaded seperately
             continue
@@ -834,8 +834,8 @@ def en_offense19(files=None, local=LOCAL, silent=True):
         data.append(post)
 
     for i, row in data_corr.iterrows():
-        text = row[0].rstrip()
-        label_str = row[2]
+        text = row.iloc[0].rstrip()
+        label_str = row.iloc[2]
         
         if text == '':
             if silent == False:
@@ -914,7 +914,7 @@ def en_offense20(files=None, local=LOCAL, silent=True):
     data = []
     for txts_df, labels_df in [(txts1_df, labels1_df), (txts2_df, labels2_df)]:
         for tweet_id, row in txts_df.iterrows():
-            text = row[0].rstrip()
+            text = row.iloc[0].rstrip()
             label_str = labels_df.loc[tweet_id].values[0]
             
             if label_str == 'OFF':  # omit the offensive class, the corrected data is loaded seperately
@@ -936,8 +936,8 @@ def en_offense20(files=None, local=LOCAL, silent=True):
             data.append(post)
 
     for i, row in data_corr.iterrows():
-        text = row[0].rstrip()
-        label_str = row[2]
+        text = row.iloc[0].rstrip()
+        label_str = row.iloc[2]
 
         if text == '':
             if silent == False:
@@ -990,7 +990,7 @@ def en_olid(files=None, local=LOCAL, silent=True):
 
     data = []
     for tweet_id, row in txts_df.iterrows():
-        text = row[0].rstrip()
+        text = row.iloc[0].rstrip()
         label_str = labels_df.loc[tweet_id].values[0]
 
         #print(tweet_id, '--', row, '\n')
@@ -1096,7 +1096,7 @@ def en_malignant(files=None, local=LOCAL, silent=True):
 
     data = []
     for i, row in txts_df.iterrows():
-        text = row[0].rstrip()
+        text = row.iloc[0].rstrip()
 
         # wikipedia talk pages-specific patterns
         lines = text.split('\n')
@@ -1125,17 +1125,17 @@ def en_malignant(files=None, local=LOCAL, silent=True):
 
         post={}
         post['text'] = text
-        if row[1] == 1:
+        if row.iloc[1] == 1:
             post['label'] = 'malignant'
-        elif row[2] == 1:
+        elif row.iloc[2] == 1:
             post['label'] = 'highly_malignant'
-        elif row[3] == 1:
+        elif row.iloc[3] == 1:
             post['label'] = 'rude'
-        elif row[4] == 1:
+        elif row.iloc[4] == 1:
             post['label'] = 'threat'
-        elif row[5] == 1:
+        elif row.iloc[5] == 1:
             post['label'] = 'malignant'  # abuse: class not compatible with abuse in other datasets
-        elif row[6] == 1:
+        elif row.iloc[6] == 1:
             post['label'] = 'loathe'
         else:
             post['label'] = 'normal'
@@ -1201,8 +1201,8 @@ def en_cad(files=None, local=LOCAL, silent=True):
     data = []
     for df in [train_df, dev_tf, test_df]:
         for i, row in df.iterrows():
-            text = row[1].rstrip()
-            label_str = row[2]
+            text = row.iloc[1].rstrip()
+            label_str = row.iloc[2]
             
             post={}
             post['text'] = text
@@ -1501,8 +1501,8 @@ def it_hate1(files=None, local=LOCAL, silent=True):
 
     data = []
     for i, row in txts_df.iterrows():
-        text = row[16].rstrip()
-        tweet_id = row[5]
+        text = row.iloc[16].rstrip()
+        tweet_id = row.iloc[5]
         labels = labels_df.loc[tweet_id]
         post={}
         post['text'] = text        
@@ -1583,8 +1583,8 @@ def ru_hate2(files=None, local=LOCAL, silent=True):
     data = []
     for i, row in df.iterrows():
         post={}
-        post['text'] = row[0].rstrip()        
-        post['label'] = int(row[1])
+        post['text'] = row.iloc[0].rstrip()        
+        post['label'] = int(row.iloc[1])
         data.append(post)
     return data
 
