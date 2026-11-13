@@ -1047,6 +1047,8 @@ def en_hatexplain(files=None, local=LOCAL, silent=True):
     for k, item in txts_json.items():
         labels = [item['annotators'][0]['label'], item['annotators'][1]['label'], item['annotators'][2]['label']]
         majority_label = max(set(labels), key = labels.count)
+        if labels.count(majority_label) < 2:  # no majority, the label would depend on set order
+            continue
         #print(labels, '--', majority_label, '\n')  # debug
 
         if majority_label not in ['hatespeech', 'offensive', 'normal']:
