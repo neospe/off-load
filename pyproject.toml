@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataload"
+version = "0.3.0"
+description = "Loaders for 43 hate speech and offensive language datasets in 18 languages, as lists of {'text', 'label'}"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Stefan Pernes" }]
+requires-python = ">=3.9"
+keywords = ["hate speech", "offensive language", "content moderation", "datasets"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = ["pandas", "openpyxl"]
+
+[project.optional-dependencies]
+datalake = ["pymongo"]  # load from a MongoDB/gridFS data lake (DATALAKE_ADDR)
+
+[project.urls]
+Homepage = "https://github.com/neospe/dataload"
+
+[tool.setuptools]
+packages = ["dataload"]

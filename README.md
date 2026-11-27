@@ -1,7 +1,7 @@
 
 # dataload
 
-A collection of data set loading functions.
+Loaders for 43 hate speech and offensive language data sets in 18 languages. Each returns a list of `{'text': ..., 'label': ...}`; `dataload.preproc` maps the label names to classes.
 
 ## functions
 
@@ -58,11 +58,13 @@ A collection of data set loading functions.
 
 ## install
 
-`pip install git+https://github.com/neospe/dataload`
+`pip install dataload`
 
 for loading from a MongoDB/gridFS data lake (see [datalake](https://github.com/neospe/datalake)):
 
-`pip install "dataload[datalake] @ git+https://github.com/neospe/dataload"`
+`pip install "dataload[datalake]"`
+
+Used by [autofit2](https://github.com/neospe/autofit2) for its moderation configs: `pip install "autofit2[dataload]"`.
 
 ## usage
 
