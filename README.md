@@ -64,7 +64,7 @@ for loading from a MongoDB/gridFS data lake (see [datalake](https://github.com/n
 
 `pip install "off-load[datalake]"`
 
-Used by [autofit2](https://github.com/neospe/autofit2) for its moderation configs: `pip install "autofit2[dataload]"`.
+Used by [autofit2](https://github.com/neospe/autofit2) for its moderation configs: `pip install "autofit2[off-load]"`.
 
 ## usage
 
