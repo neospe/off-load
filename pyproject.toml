@@ -23,7 +23,7 @@ dependencies = ["pandas", "openpyxl"]
 datalake = ["pymongo"]  # load from a MongoDB/gridFS data lake (DATALAKE_ADDR)
 
 [project.urls]
-Homepage = "https://github.com/neospe/dataload"
+Homepage = "https://github.com/neospe/off-load"
 
 [tool.setuptools]
 packages = ["off_load"]
