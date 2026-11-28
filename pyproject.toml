@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Stefan Pernes" }]
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 keywords = ["hate speech", "offensive language", "content moderation", "datasets"]
 classifiers = [
     "Programming Language :: Python :: 3",
