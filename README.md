@@ -1,7 +1,7 @@
 
-# dataload
+# off-load
 
-Loaders for 43 hate speech and offensive language data sets in 18 languages. Each returns a list of `{'text': ..., 'label': ...}`; `dataload.preproc` maps the label names to classes.
+Loaders for 43 hate speech and offensive language data sets in 18 languages. Each returns a list of `{'text': ..., 'label': ...}`; `off_load.preproc` maps the label names to classes. Formerly `dataload`.
 
 ## functions
 
@@ -58,11 +58,11 @@ Loaders for 43 hate speech and offensive language data sets in 18 languages. Eac
 
 ## install
 
-`pip install dataload`
+`pip install off-load`, then `import off_load`
 
 for loading from a MongoDB/gridFS data lake (see [datalake](https://github.com/neospe/datalake)):
 
-`pip install "dataload[datalake]"`
+`pip install "off-load[datalake]"`
 
 Used by [autofit2](https://github.com/neospe/autofit2) for its moderation configs: `pip install "autofit2[dataload]"`.
 
@@ -75,7 +75,7 @@ git clone https://github.com/t-davidson/hate-speech-and-offensive-language data/
 ```
 
 ```python
-from dataload.loader import en_hate1
+from off_load.loader import en_hate1
 data = en_hate1()  # [{'text': ..., 'label': ...}, ...]
 ```
 
@@ -83,6 +83,6 @@ Other locations can be passed with `files=[...]`. If `DATALAKE_ADDR` is set (e.g
 
 ## good to know
 
-- `dataload` is built into [augment](https://github.com/neospe/augment), [bpemb](https://github.com/neospe/bpemb), and [autofit](https://github.com/neospe/autofit) as well as [autofit2](https://github.com/neospe/autofit2).
+- `off-load` (as `dataload`) is built into [augment](https://github.com/neospe/augment), [bpemb](https://github.com/neospe/bpemb), and [autofit](https://github.com/neospe/autofit) as well as [autofit2](https://github.com/neospe/autofit2).
 - The paper _Antypas & Camacho-Collados - Robust Hate Speech Detection in Social Media: A Cross-Dataset Empirical Evaluation_ [[arxiv link](https://arxiv.org/abs/2307.01680)] backs up some of our re-labelings and selective use of certain data sets in order to improve data aggregation.
 
