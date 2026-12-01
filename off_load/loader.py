@@ -1812,7 +1812,7 @@ def pt_hate3(files=None, local=LOCAL, silent=True):
         df = pd.read_csv(f, delimiter=',')
     else:
         if not files:
-            files = ['data/pt/ToLD-Br/ToLD-Br.csv']
+            files = ['data/pt/ToLD-Br/ToLD-BR.csv']
         df = pd.read_csv(files[0], delimiter=',')
 
     data = []
@@ -1977,7 +1977,7 @@ def id_hate1(files=None, local=LOCAL, silent=True):
     else:
         if not files:
             files = ['data/id/id-hatespeech-detection/IDHSD_RIO_unbalanced_713_2017.txt']
-        df = pd.read_csv(files[0], delimiter='\t', index_col=False)
+        df = pd.read_csv(files[0], delimiter='\t', index_col=False, encoding='cp1252')
 
     data = []
     for i, row in df.iterrows():
@@ -2005,7 +2005,7 @@ def id_hate2(files=None, local=LOCAL, silent=True):
     else:
         if not files:
             files = ['data/id/id-multi-label-hate-speech-and-abusive-language-detection/re_dataset.csv']
-        df = pd.read_csv(files[0], delimiter=',', index_col=False)
+        df = pd.read_csv(files[0], delimiter=',', index_col=False, encoding='cp1252')
 
     data = []
     for i, row in df.iterrows():
