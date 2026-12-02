@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "off-load"
-version = "0.3.0"
+version = "0.3.1"
 description = "Loaders for 43 hate speech and offensive language datasets in 18 languages, as lists of {'text', 'label'}"
 readme = "README.md"
 license = "MIT"
