@@ -86,3 +86,4 @@ Other locations can be passed with `files=[...]`. If `DATALAKE_ADDR` is set (e.g
 - `off-load` is built into [augment](https://github.com/neospe/augment), [bpemb](https://github.com/neospe/bpemb), and [autofit](https://github.com/neospe/autofit) as well as [autofit2](https://github.com/neospe/autofit2).
 - The paper _Antypas & Camacho-Collados - Robust Hate Speech Detection in Social Media: A Cross-Dataset Empirical Evaluation_ [[arxiv link](https://arxiv.org/abs/2307.01680)] backs up some of our re-labelings and selective use of certain data sets in order to improve data aggregation.
 
+Published on PyPI: [off-load](https://pypi.org/project/off-load/)
