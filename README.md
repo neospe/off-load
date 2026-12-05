@@ -3,6 +3,8 @@
 
 Loaders for 43 hate speech and offensive language data sets in 18 languages. Each returns a list of `{'text': ..., 'label': ...}`; `off_load.preproc` maps the label names to classes. Formerly `dataload`.
 
+Documentation, with a page per dataset: [off-load.readthedocs.io](https://off-load.readthedocs.io/)
+
 ## functions
 
 | Code              | Dataset Name                                      | Languages        |
@@ -16,7 +18,7 @@ Loaders for 43 hate speech and offensive language data sets in 18 languages. Eac
 | `en_hate2`      | NAACL_SRW_2016                                 | en            |
 | `en_hate3`      | hate-speech-dataset                           | en            |
 | `en_hate4`      | hatespeechtwitter                             | en            |
-| `en_delft`      | delft/data/sequenceLabelling/toxic            | en            |
+| `en_delft`      | delft/data/textClassification/toxic (Jigsaw)  | en            |
 | `en_offense19`  | OffensEval 2019 (SemEval 2019 - Task 6)       | en            |
 | `en_offense20`  | OffensEval 2020                               | en            |
 | `en_olid`      | OLID                                          | en            |

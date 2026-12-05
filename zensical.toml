@@ -1,0 +1,69 @@
+[project]
+site_name = "off-load"
+site_url = "https://off-load.readthedocs.io/"
+site_description = "Python loaders for 43 hate speech and offensive language datasets in 18 languages, with a shared text/label format and label mappings"
+site_author = "Stefan Pernes"
+copyright = "Copyright &copy; 2026 Stefan Pernes"
+repo_url = "https://github.com/neospe/off-load"
+repo_name = "neospe/off-load"
+edit_uri = "edit/master/docs/"
+nav = [
+  { "Home" = "index.md" },
+  { "Usage" = "usage.md" },
+  { "Labels and preprocessing" = "labels.md" },
+  { "Datasets" = "datasets/index.md" },
+  { "Utility loaders" = "utilities.md" },
+]
+
+[project.theme]
+language = "en"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/neospe/off-load"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/python"
+link = "https://pypi.org/project/off-load/"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true

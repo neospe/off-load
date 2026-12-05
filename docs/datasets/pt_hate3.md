@@ -1,0 +1,31 @@
+# ToLD-Br
+
+Loader: `off_load.loader.pt_hate3` · Languages: Portuguese (`pt`)
+
+**Size:** 21k tweets  
+**Reference:** Leite et al. (2020), *Toxic Language Detection in Social Media for Brazilian Portuguese: New Dataset and Multilingual Analysis*, AACL
+
+## Load
+
+```python
+from off_load.loader import pt_hate3
+
+data = pt_hate3()
+```
+
+Default paths, relative to the working directory:
+
+- `data/pt/ToLD-Br/ToLD-BR.csv`
+
+## Labels
+
+| Label | Meaning | Binary class | Multi-class |
+|---|---|---|---|
+| `0` | not toxic | 0 (none) | 0 (none) |
+| `1` | toxic | 1 (offense) | 1 (spam) |
+
+The class columns show what `MAPPING_BINARYCLASS` and `MAPPING_MULTICLASS` from `off_load.preproc` map each label to; — means the label isn't mapped. See [Labels and preprocessing](../labels.md).
+
+## Notes
+
+- Each category (homophobia, obscene, insult, racism, misogyny, xenophobia) counts how many of three annotators flagged the text. The loader returns `1` if any category was flagged by at least two.
