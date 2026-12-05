@@ -1472,6 +1472,10 @@ def it_hate1(files=None, local=LOCAL, silent=True):
     for i, row in txts_df.iterrows():
         text = row.iloc[16].rstrip()
         tweet_id = row.iloc[5]
+        if "'s account is temporarily unavailable because it violates" in text:
+            if silent == False:
+                print('tweet unavailable: %s' % (tweet_id))
+            continue
         labels = labels_df.loc[tweet_id]
         post={}
         post['text'] = text        
