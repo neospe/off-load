@@ -2,8 +2,10 @@
 
 Loader: `off_load.loader.de_germeval` · Languages: German (`de`), Italian (`it`)
 
-**Size:** depends on the files passed  
-**Reference:** Wiegand et al. (2018), *Overview of the GermEval 2018 Shared Task on the Identification of Offensive Language*, GermEval
+**References:**
+
+- Michael Wiegand, Melanie Siegel and Josef Ruppenhofer (2018). *Overview of the GermEval 2018 Shared Task on the Identification of Offensive Language*. Proceedings of GermEval 2018, 14th Conference on Natural Language Processing (KONVENS 2018). <https://doi.org/10.1553/0x003a105d>
+- Julia Maria Struß, Melanie Siegel, Josef Ruppenhofer, Michael Wiegand and Manfred Klenner (2019). *Overview of GermEval Task 2, 2019 Shared Task on the Identification of Offensive Language*. Proceedings of the 15th Conference on Natural Language Processing (KONVENS 2019). <https://opus4.kobv.de/opus4-fhpotsdam/frontdoor/index/index/docId/2620>
 
 ## Load
 

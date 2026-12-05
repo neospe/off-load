@@ -2,9 +2,8 @@
 
 Loader: `off_load.loader.it_hate1` · Languages: Italian (`it`)
 
-**Size:** 6,928 tweets  
 **Source:** <https://github.com/msang/hate-speech-corpus>  
-**Reference:** Sanguinetti et al. (2018), *An Italian Twitter Corpus of Hate Speech against Immigrants*, LREC
+**Reference:** Manuela Sanguinetti, Fabio Poletto, Cristina Bosco, Viviana Patti and Marco Stranisci (2018). *An Italian Twitter Corpus of Hate Speech against Immigrants*. Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018). <https://aclanthology.org/L18-1443>
 
 ## Load
 

@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.id_hate1` · Languages: Indonesian (`id`)
 
-**Size:** 713 tweets  
-**Reference:** Alfina et al. (2017), *Hate Speech Detection in the Indonesian Language: A Dataset and Preliminary Study*, ICACSIS
+**Reference:** Ika Alfina, Rio Mulia, Mohamad Ivan Fanany and Yudo Ekanata (2017). *Hate speech detection in the Indonesian language: A dataset and preliminary study*. 2017 International Conference on Advanced Computer Science and Information Systems (ICACSIS). <https://doi.org/10.1109/ICACSIS.2017.8355039>
 
 ## Load
 

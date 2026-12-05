@@ -2,9 +2,8 @@
 
 Loader: `off_load.loader.de_germeval2021` · Languages: German (`de`)
 
-**Size:** 4,188 Facebook comments (training and test sets)  
 **Source:** <https://github.com/germeval2021toxic/SharedTask>  
-**Reference:** Risch et al. (2021), *Overview of the GermEval 2021 Shared Task on the Identification of Toxic, Engaging, and Fact-Claiming Comments*, GermEval
+**Reference:** Julian Risch, Anke Stoll, Lena Wilms and Michael Wiegand (2021). *Overview of the GermEval 2021 Shared Task on the Identification of Toxic, Engaging, and Fact-Claiming Comments*. Proceedings of the GermEval 2021 Shared Task on the Identification of Toxic, Engaging, and Fact-Claiming Comments, pages 1–12. <https://aclanthology.org/2021.germeval-1.1>
 
 ## Load
 

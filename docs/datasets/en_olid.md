@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.en_olid` · Languages: English (`en`)
 
-**Size:** 860 tweets (level A test set)  
-**Reference:** Zampieri et al. (2019), *Predicting the Type and Target of Offensive Posts in Social Media*, NAACL
+**Reference:** Marcos Zampieri, Shervin Malmasi, Preslav Nakov, Sara Rosenthal, Noura Farra and Ritesh Kumar (2019). *Predicting the Type and Target of Offensive Posts in Social Media*. Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), pages 1415–1420. <https://aclanthology.org/N19-1144>
 
 ## Load
 

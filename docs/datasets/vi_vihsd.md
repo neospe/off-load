@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.vi_vihsd` · Languages: Vietnamese (`vi`)
 
-**Size:** about 33k comments  
-**Reference:** Luu et al. (2021), *A Large-scale Dataset for Hate Speech Detection on Vietnamese Social Media Texts*, IEA/AIE
+**Reference:** Son T. Luu, Kiet Van Nguyen and Ngan Luu-Thuy Nguyen (2021). *A Large-Scale Dataset for Hate Speech Detection on Vietnamese Social Media Texts*. Advances and Trends in Artificial Intelligence (IEA/AIE 2021), Lecture Notes in Computer Science. <https://doi.org/10.1007/978-3-030-79457-6_35>
 
 ## Load
 

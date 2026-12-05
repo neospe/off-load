@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.da_dkhate` · Languages: Danish (`da`)
 
-**Size:** about 3,600 comments  
-**Reference:** Sigurbergsson & Derczynski (2020), *Offensive Language and Hate Speech Detection for Danish*, LREC
+**Reference:** Gudbjartur Ingi Sigurbergsson and Leon Derczynski (2020). *Offensive Language and Hate Speech Detection for Danish*. Proceedings of the Twelfth Language Resources and Evaluation Conference, pages 3498–3508. <https://aclanthology.org/2020.lrec-1.430>
 
 ## Load
 

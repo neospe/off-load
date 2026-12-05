@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.en_spam1` · Languages: English (`en`)
 
-**Size:** 5,574 messages, of which 747 are spam  
-**Reference:** Almeida et al. (2011), *Contributions to the Study of SMS Spam Filtering: New Collection and Results*, DocEng
+**Reference:** Tiago A. Almeida, José María G. Hidalgo and Akebo Yamakami (2011). *Contributions to the study of SMS spam filtering*. Proceedings of the 11th ACM symposium on Document engineering. <https://doi.org/10.1145/2034691.2034742>
 
 ## Load
 

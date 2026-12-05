@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.largescale_hate` · Languages: English (`en`), Turkish (`tr`)
 
-**Size:** 100k tweets  
-**Reference:** Toraman et al. (2022), *Large-Scale Hate Speech Detection with Cross-Domain Transfer*, LREC
+**Reference:** Cagri Toraman, Furkan Şahinuç and Eyup Yilmaz (2022). *Large-Scale Hate Speech Detection with Cross-Domain Transfer*. Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 2215–2225. <https://aclanthology.org/2022.lrec-1.238>
 
 ## Load
 

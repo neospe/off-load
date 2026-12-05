@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.el_offense20` · Languages: Greek (`el`)
 
-**Size:** about 10k tweets  
-**Reference:** Pitenis et al. (2020), *Offensive Language Identification in Greek*, LREC
+**Reference:** Zesis Pitenis, Marcos Zampieri and Tharindu Ranasinghe (2020). *Offensive Language Identification in Greek*. Proceedings of the Twelfth Language Resources and Evaluation Conference, pages 5113–5119. <https://aclanthology.org/2020.lrec-1.629>
 
 ## Load
 

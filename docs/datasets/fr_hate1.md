@@ -2,7 +2,8 @@
 
 Loader: `off_load.loader.fr_hate1` · Languages: French (`fr`)
 
-**Size:** about 4,000 tweets
+**Source:** <https://github.com/Mik3M4n/help_dicrah>  
+**Reference:** Mik3M4n (2018). *help_dicrah: A ML-based hate speech detection tool on Twitter (in French)*. GitHub repository. <https://github.com/Mik3M4n/help_dicrah>
 
 ## Load
 

@@ -2,7 +2,7 @@
 
 Loader: `off_load.loader.tr_troff` · Languages: Turkish (`tr`)
 
-**Size:** about 36k tweets
+**Reference:** Çağrı Çöltekin (2020). *A Corpus of Turkish Offensive Language on Social Media*. Proceedings of the Twelfth Language Resources and Evaluation Conference, pages 6174–6184. <https://aclanthology.org/2020.lrec-1.758>
 
 ## Load
 

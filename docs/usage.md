@@ -63,6 +63,18 @@ Most loaders share the same keyword arguments:
 Loaders don't deduplicate across datasets and don't split into train and test sets. Where a dataset
 comes with predefined splits, the loader concatenates them, unless noted otherwise on its page.
 
+### Older names
+
+For configs written for autofit v1, some loaders are also available under their old names:
+
+| Old name | Loader |
+|---|---|
+| `hate1`, `hate2`, `hate3`, `hate4` | `en_hate1` … `en_hate4` |
+| `offense19`, `offense20` | `en_offense19`, `en_offense20` |
+| `olid`, `hatexplain`, `malignant` | `en_olid`, `en_hatexplain`, `en_malignant` |
+| `threat1`, `spam1` | `en_threat1`, `en_spam1` |
+| `germeval`, `it_hate2` | `de_germeval` (`it_hate2` for the HaSpeeDe 2 files, which use the same format) |
+
 ## Combining datasets
 
 Because all loaders return the same format, datasets can be concatenated and mapped to shared

@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.en_offense19` · Languages: English (`en`)
 
-**Size:** about 13k tweets  
-**Reference:** Zampieri et al. (2019), *SemEval-2019 Task 6: Identifying and Categorizing Offensive Language in Social Media (OffensEval)*, SemEval
+**Reference:** Marcos Zampieri, Shervin Malmasi, Preslav Nakov, Sara Rosenthal, Noura Farra and Ritesh Kumar (2019). *SemEval-2019 Task 6: Identifying and Categorizing Offensive Language in Social Media (OffensEval)*. Proceedings of the 13th International Workshop on Semantic Evaluation, pages 75–86. <https://aclanthology.org/S19-2010>
 
 ## Load
 

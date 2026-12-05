@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.en_hatexplain` · Languages: English (`en`)
 
-**Size:** about 20k posts  
-**Reference:** Mathew et al. (2021), *HateXplain: A Benchmark Dataset for Explainable Hate Speech Detection*, AAAI
+**Reference:** Binny Mathew, Punyajoy Saha, Seid Muhie Yimam, Chris Biemann, Pawan Goyal and Animesh Mukherjee (2021). *HateXplain: A Benchmark Dataset for Explainable Hate Speech Detection*. Proceedings of the AAAI Conference on Artificial Intelligence. <https://doi.org/10.1609/aaai.v35i17.17745>
 
 ## Load
 

@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.conan` · Languages: English (`en`), French (`fr`), Italian (`it`)
 
-**Size:** about 15k hate speech/counter-speech pairs in the CSV; 2,502 examples for Italian after filtering  
-**Reference:** Chung et al. (2019), *CONAN – COunter NArratives through Nichesourcing*, ACL
+**Reference:** Yi-Ling Chung, Elizaveta Kuzmenko, Serra Sinem Tekiroglu and Marco Guerini (2019). *CONAN - COunter NArratives through Nichesourcing: a Multilingual Dataset of Responses to Fight Online Hate Speech*. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 2819–2829. <https://aclanthology.org/P19-1271>
 
 ## Load
 

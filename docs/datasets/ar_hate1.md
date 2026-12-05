@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.ar_hate1` · Languages: Arabic (`ar`)
 
-**Size:** about 32k comments  
-**Reference:** Mubarak et al. (2017), *Abusive Language Detection on Arabic Social Media*, Workshop on Abusive Language Online
+**Reference:** Hamdy Mubarak, Kareem Darwish and Walid Magdy (2017). *Abusive Language Detection on Arabic Social Media*. Proceedings of the First Workshop on Abusive Language Online, pages 52–56. <https://aclanthology.org/W17-3008>
 
 ## Load
 

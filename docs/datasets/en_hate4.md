@@ -2,9 +2,8 @@
 
 Loader: `off_load.loader.en_hate4` · Languages: English (`en`)
 
-**Size:** 80k tweets  
 **Source:** <https://dataverse.mpi-sws.org/dataset.xhtml?persistentId=doi:10.5072/FK2/ZDTEMN>  
-**Reference:** Founta et al. (2018), *Large Scale Crowdsourcing and Characterization of Twitter Abusive Behavior*, ICWSM
+**Reference:** Antigoni Founta, Constantinos Djouvas, Despoina Chatzakou, Ilias Leontiadis, Jeremy Blackburn, Gianluca Stringhini, Athena Vakali, Michael Sirivianos and Nicolas Kourtellis (2018). *Large Scale Crowdsourcing and Characterization of Twitter Abusive Behavior*. Proceedings of the International AAAI Conference on Web and Social Media. <https://doi.org/10.1609/icwsm.v12i1.14991>
 
 ## Load
 

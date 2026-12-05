@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.pt_hate1` · Languages: Portuguese (`pt`)
 
-**Size:** 2,290 comments (OffComBR-2 and OffComBR-3)  
-**Reference:** de Pelle & Moreira (2017), *Offensive Comments in the Brazilian Web: A Dataset and Baseline Results*, BraSNAM
+**Reference:** Rogers Prates de Pelle and Viviane P. Moreira (2017). *Offensive Comments in the Brazilian Web: a dataset and baseline results*. Anais do VI Brazilian Workshop on Social Network Analysis and Mining (BraSNAM 2017). <https://doi.org/10.5753/brasnam.2017.3260>
 
 ## Load
 

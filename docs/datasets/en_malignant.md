@@ -2,7 +2,8 @@
 
 Loader: `off_load.loader.en_malignant` · Languages: English (`en`)
 
-**Size:** about 160k comments
+**Source:** <https://www.kaggle.com/datasets/surekharamireddy/malignant-comment-classification>  
+**Reference:** Surekha Ramireddy (2020). *Malignant Comment Classification*. Kaggle. <https://www.kaggle.com/datasets/surekharamireddy/malignant-comment-classification>
 
 ## Load
 
@@ -31,7 +32,8 @@ The class columns show what `MAPPING_BINARYCLASS` and `MAPPING_MULTICLASS` from 
 
 ## Notes
 
-- Threats are well annotated but rare (about 400).
-- Profanity (`rude`) alone is rare too (about 300).
-- `malignant` and `highly_malignant` act as umbrella categories; about 5,000 examples are only labeled `malignant`.
-- The original `abuse` class isn't compatible with abuse in other datasets and is returned as `malignant`.
+- A renamed copy of the training set of the Jigsaw Toxic Comment Classification Challenge: the same Wikipedia talk page comments and IDs, with the columns toxic, severe_toxic, obscene, threat, insult and identity_hate renamed to malignant, highly_malignant, rude, threat, abuse and loathe. Don't combine it with [en_delft](en_delft.md), whose training part is the same data.
+- Threats are well annotated but rare.
+- Profanity (`rude`) alone is rare too.
+- `malignant` and `highly_malignant` act as umbrella categories; some examples are only labeled `malignant`.
+- `abuse` (Jigsaw's insult) isn't compatible with abuse in other datasets and is returned as `malignant`.

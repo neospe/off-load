@@ -2,7 +2,7 @@
 
 Loader: `off_load.loader.ru_hate3` · Languages: Russian (`ru`)
 
-**Size:** 5,594 texts
+**Reference:** Ekaterina Pronoza, Polina Panicheva, Olessia Koltsova and Paolo Rosso (2021). *Detecting ethnicity-targeted hate speech in Russian social media texts*. Information Processing & Management. <https://doi.org/10.1016/j.ipm.2021.102674>
 
 ## Load
 

@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.id_hate2` · Languages: Indonesian (`id`)
 
-**Size:** about 13k tweets  
-**Reference:** Ibrohim & Budi (2019), *Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter*, Workshop on Abusive Language Online
+**Reference:** Muhammad Okky Ibrohim and Indra Budi (2019). *Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter*. Proceedings of the Third Workshop on Abusive Language Online, pages 46–57. <https://aclanthology.org/W19-3506>
 
 ## Load
 

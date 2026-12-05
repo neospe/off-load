@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.nl_dalc` · Languages: Dutch (`nl`)
 
-**Size:** about 11k tweets (v2.0 training set)  
-**Reference:** Caselli et al. (2021), *DALC: the Dutch Abusive Language Corpus*, Workshop on Online Abuse and Harms
+**Reference:** Ward Ruitenbeek, Victor Zwart, Robin Van Der Noord, Zhenja Gnezdilov and Tommaso Caselli (2022). *"Zo Grof !": A Comprehensive Corpus for Offensive and Abusive Language in Dutch*. Proceedings of the Sixth Workshop on Online Abuse and Harms (WOAH), pages 40–56. <https://aclanthology.org/2022.woah-1.5>
 
 ## Load
 

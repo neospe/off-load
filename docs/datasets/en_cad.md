@@ -2,9 +2,8 @@
 
 Loader: `off_load.loader.en_cad` · Languages: English (`en`)
 
-**Size:** about 23k Reddit posts (v1.1)  
 **Source:** <https://doi.org/10.5281/zenodo.4881008>  
-**Reference:** Vidgen et al. (2021), *Introducing CAD: the Contextual Abuse Dataset*, NAACL
+**Reference:** Bertie Vidgen, Dong Nguyen, Helen Margetts, Patricia Rossini and Rebekah Tromble (2021). *Introducing CAD: the Contextual Abuse Dataset*. Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pages 2289–2303. <https://aclanthology.org/2021.naacl-main.182>
 
 ## Load
 

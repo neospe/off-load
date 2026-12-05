@@ -2,8 +2,8 @@
 
 Loader: `off_load.loader.ru_hate1` · Languages: Russian (`ru`)
 
-**Size:** 8,840 human-labeled messages (7,064 train, 937 test, 839 validation)  
-**Reference:** Babakov et al. (2021), *Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company's Reputation*, BSNLP
+**Source:** <https://www.kaggle.com/datasets/nigula/russianinappropriatemessages>  
+**Reference:** Nikolay Babakov, Varvara Logacheva, Olga Kozlova, Nikita Semenov and Alexander Panchenko (2021). *Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company's Reputation*. Proceedings of the 8th Workshop on Balto-Slavic Natural Language Processing, pages 26–36. <https://aclanthology.org/2021.bsnlp-1.4>
 
 ## Load
 

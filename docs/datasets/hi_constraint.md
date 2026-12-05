@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.hi_constraint` · Languages: Hindi (`hi`)
 
-**Size:** about 8k posts  
-**Reference:** Bhardwaj et al. (2020), *Hostility Detection Dataset in Hindi*, arXiv:2011.03588
+**Reference:** Mohit Bhardwaj, Md Shad Akhtar, Asif Ekbal, Amitava Das and Tanmoy Chakraborty (2020). *Hostility Detection Dataset in Hindi*. arXiv:2011.03588. <https://arxiv.org/abs/2011.03588>
 
 ## Load
 

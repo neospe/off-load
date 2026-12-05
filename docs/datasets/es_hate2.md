@@ -2,7 +2,8 @@
 
 Loader: `off_load.loader.es_hate2` · Languages: Spanish (`es`)
 
-**Size:** about 4,100 examples: 1,969 Facebook comments and 2,153 from MEX-A3T
+**Source:** <https://github.com/violentometro-online-team/violentometro-online>  
+**Reference:** Violentómetro Online team (2020). *violentometro-online: Prototype to detect Spanish hate-speech against women online*. GitHub repository. <https://github.com/violentometro-online-team/violentometro-online>
 
 ## Load
 

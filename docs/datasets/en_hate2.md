@@ -2,9 +2,8 @@
 
 Loader: `off_load.loader.en_hate2` · Languages: English (`en`)
 
-**Size:** 16,035 tweets before filtering  
 **Source:** <https://github.com/zeerakw/hatespeech>  
-**Reference:** Waseem & Hovy (2016), *Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter*, NAACL Student Research Workshop
+**Reference:** Zeerak Waseem and Dirk Hovy (2016). *Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter*. Proceedings of the NAACL Student Research Workshop, pages 88–93. <https://aclanthology.org/N16-2013>
 
 ## Load
 

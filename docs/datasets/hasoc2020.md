@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.hasoc2020` · Languages: German (`de`), English (`en`), Hindi (`hi`)
 
-**Size:** about 3k posts per language  
-**Reference:** Mandl et al. (2020), *Overview of the HASOC Track at FIRE 2020*, FIRE
+**Reference:** Thomas Mandl, Sandip Modha, Gautam Kishore Shahi, Amit Kumar Jaiswal, Durgesh Nandini, Daksh Patel, Prasenjit Majumder and Johannes Schäfer (2020). *Overview of the HASOC track at FIRE 2020: Hate Speech and Offensive Content Identification in Indo-European Languages*. Working Notes of FIRE 2020, CEUR Workshop Proceedings 2826, pages 87–111. <https://ceur-ws.org/Vol-2826/T2-1.pdf>
 
 ## Load
 

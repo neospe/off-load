@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.pt_hate3` · Languages: Portuguese (`pt`)
 
-**Size:** 21k tweets  
-**Reference:** Leite et al. (2020), *Toxic Language Detection in Social Media for Brazilian Portuguese: New Dataset and Multilingual Analysis*, AACL
+**Reference:** João Augusto Leite, Diego Silva, Kalina Bontcheva and Carolina Scarton (2020). *Toxic Language Detection in Social Media for Brazilian Portuguese: New Dataset and Multilingual Analysis*. Proceedings of the 1st Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 10th International Joint Conference on Natural Language Processing, pages 914–924. <https://aclanthology.org/2020.aacl-main.91>
 
 ## Load
 

@@ -2,7 +2,7 @@
 
 Loader: `off_load.loader.en_threat1` · Languages: English (`en`)
 
-**Reference:** Muschalik (2018), *Threatening in English: A Mixed Method Approach*, John Benjamins (appendix)
+**Reference:** Julia Muschalik (2018). *Threatening in English*. Pragmatics & Beyond New Series 284, John Benjamins. <https://doi.org/10.1075/pbns.284>
 
 ## Load
 

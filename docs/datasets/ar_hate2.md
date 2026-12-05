@@ -2,7 +2,7 @@
 
 Loader: `off_load.loader.ar_hate2` · Languages: Arabic (`ar`)
 
-**Size:** about 15k YouTube comments
+**Reference:** Azalden Alakrot, Liam Murray and Nikola S. Nikolov (2018). *Dataset Construction for the Detection of Anti-Social Behaviour in Online Communication in Arabic*. Procedia Computer Science. <https://doi.org/10.1016/j.procs.2018.10.473>
 
 ## Load
 

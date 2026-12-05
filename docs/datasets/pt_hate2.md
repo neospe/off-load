@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.pt_hate2` · Languages: Portuguese (`pt`)
 
-**Size:** 7,479 tweets  
-**Reference:** Fortuna et al. (2019), *A Hierarchically-Labeled Portuguese Hate Speech Dataset*, Workshop on Abusive Language Online
+**Reference:** Paula Fortuna, João Rocha da Silva, Juan Soler-Company, Leo Wanner and Sérgio Nunes (2019). *A Hierarchically-Labeled Portuguese Hate Speech Dataset*. Proceedings of the Third Workshop on Abusive Language Online, pages 94–104. <https://aclanthology.org/W19-3510>
 
 ## Load
 

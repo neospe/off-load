@@ -2,8 +2,10 @@
 
 Loader: `off_load.loader.en_offense20` · Languages: English (`en`)
 
-**Size:** SemEval test set plus extended test set  
-**Reference:** Zampieri et al. (2020), *SemEval-2020 Task 12: Multilingual Offensive Language Identification in Social Media (OffensEval 2020)*, SemEval
+**References:**
+
+- Marcos Zampieri, Preslav Nakov, Sara Rosenthal, Pepa Atanasova, Georgi Karadzhov, Hamdy Mubarak, Leon Derczynski, Zeses Pitenis and Çağrı Çöltekin (2020). *SemEval-2020 Task 12: Multilingual Offensive Language Identification in Social Media (OffensEval 2020)*. Proceedings of the Fourteenth Workshop on Semantic Evaluation, pages 1425–1447. <https://aclanthology.org/2020.semeval-1.188>
+- Sara Rosenthal, Pepa Atanasova, Georgi Karadzhov, Marcos Zampieri and Preslav Nakov (2021). *SOLID: A Large-Scale Semi-Supervised Dataset for Offensive Language Identification*. Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021, pages 915–928. <https://aclanthology.org/2021.findings-acl.80>
 
 ## Load
 

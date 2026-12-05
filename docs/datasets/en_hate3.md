@@ -2,9 +2,8 @@
 
 Loader: `off_load.loader.en_hate3` · Languages: English (`en`)
 
-**Size:** 10,943 sentences  
 **Source:** <https://github.com/aitor-garcia-p/hate-speech-dataset>  
-**Reference:** de Gibert et al. (2018), *Hate Speech Dataset from a White Supremacy Forum*, Workshop on Abusive Language Online
+**Reference:** Ona de Gibert, Naiara Perez, Aitor García-Pablos and Montse Cuadros (2018). *Hate Speech Dataset from a White Supremacy Forum*. Proceedings of the 2nd Workshop on Abusive Language Online (ALW2), pages 11–20. <https://aclanthology.org/W18-5102>
 
 ## Load
 

@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.hateval2019` · Languages: English (`en`), Spanish (`es`)
 
-**Size:** about 6,600 tweets per language  
-**Reference:** Basile et al. (2019), *SemEval-2019 Task 5: Multilingual Detection of Hate Speech Against Immigrants and Women in Twitter*, SemEval
+**Reference:** Valerio Basile, Cristina Bosco, Elisabetta Fersini, Debora Nozza, Viviana Patti, Francisco Manuel Rangel Pardo, Paolo Rosso and Manuela Sanguinetti (2019). *SemEval-2019 Task 5: Multilingual Detection of Hate Speech Against Immigrants and Women in Twitter*. Proceedings of the 13th International Workshop on Semantic Evaluation, pages 54–63. <https://aclanthology.org/S19-2007>
 
 ## Load
 

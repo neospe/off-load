@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.pl_poleval19` · Languages: Polish (`pl`)
 
-**Size:** about 11k tweets (training set)  
-**Reference:** Ptaszynski et al. (2019), *Results of the PolEval 2019 Shared Task 6: First Dataset and Open Shared Task for Automatic Cyberbullying Detection in Polish Twitter*
+**Reference:** Michal Ptaszynski, Agata Pieciukiewicz and Paweł Dybała (2019). *Results of the PolEval 2019 Shared Task 6: First Dataset and Open Shared Task for Automatic Cyberbullying Detection in Polish Twitter*. Proceedings of the PolEval 2019 Workshop. <https://ruj.uj.edu.pl/xmlui/handle/item/152265>
 
 ## Load
 

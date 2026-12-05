@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.mr_mahahate` · Languages: Marathi (`mr`)
 
-**Size:** about 37k tweets  
-**Reference:** Velankar et al. (2022), *L3Cube-MahaHate: A Tweet-based Marathi Hate Speech Detection Dataset and BERT Models*
+**Reference:** Hrushikesh Patil, Abhishek Velankar and Raviraj Joshi (2022). *L3Cube-MahaHate: A Tweet-based Marathi Hate Speech Detection Dataset and BERT Models*. Proceedings of the Third Workshop on Threat, Aggression and Cyberbullying (TRAC 2022), pages 1–9. <https://aclanthology.org/2022.trac-1.1>
 
 ## Load
 

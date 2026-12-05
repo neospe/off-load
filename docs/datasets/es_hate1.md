@@ -2,9 +2,8 @@
 
 Loader: `off_load.loader.es_hate1` · Languages: Spanish (`es`)
 
-**Size:** 6,000 tweets  
 **Source:** <https://zenodo.org/record/2592149>  
-**Reference:** Pereira-Kohatsu et al. (2019), *Detecting and Monitoring Hate Speech in Twitter*, Sensors
+**Reference:** Juan Carlos Pereira-Kohatsu, Lara Quijano-Sánchez, Federico Liberatore and Miguel Camacho-Collados (2019). *Detecting and Monitoring Hate Speech in Twitter*. Sensors. <https://doi.org/10.3390/s19214654>
 
 ## Load
 

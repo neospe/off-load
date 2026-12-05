@@ -2,9 +2,8 @@
 
 Loader: `off_load.loader.en_hate1` · Languages: English (`en`)
 
-**Size:** 24,783 tweets  
 **Source:** <https://github.com/t-davidson/hate-speech-and-offensive-language>  
-**Reference:** Davidson et al. (2017), *Automated Hate Speech Detection and the Problem of Offensive Language*, ICWSM
+**Reference:** Thomas Davidson, Dana Warmsley, Michael Macy and Ingmar Weber (2017). *Automated Hate Speech Detection and the Problem of Offensive Language*. Proceedings of the International AAAI Conference on Web and Social Media. <https://doi.org/10.1609/icwsm.v11i1.14955>
 
 ## Load
 

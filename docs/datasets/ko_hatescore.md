@@ -2,7 +2,7 @@
 
 Loader: `off_load.loader.ko_hatescore` · Languages: Korean (`ko`)
 
-**Size:** about 11k comments
+**Reference:** TaeYoung Kang, Eunrang Kwon, Junbum Lee, Youngeun Nam, Junmo Song and JeongKyu Suh (2022). *Korean Online Hate Speech Dataset for Multilabel Classification: How Can Social Science Improve Dataset on Hate Speech?*. arXiv:2204.03262. <https://arxiv.org/abs/2204.03262>
 
 ## Load
 

@@ -2,8 +2,7 @@
 
 Loader: `off_load.loader.mlma_hate` · Languages: Arabic (`ar`), English (`en`), French (`fr`)
 
-**Size:** 4,014 tweets per language before filtering; 2,808 (French) and 2,449 (Arabic) after  
-**Reference:** Ousidhoum et al. (2019), *Multilingual and Multi-Aspect Hate Speech Analysis*, EMNLP
+**Reference:** Nedjma Ousidhoum, Zizheng Lin, Hongming Zhang, Yangqiu Song and Dit-Yan Yeung (2019). *Multilingual and Multi-Aspect Hate Speech Analysis*. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 4675–4684. <https://aclanthology.org/D19-1474>
 
 ## Load
 
