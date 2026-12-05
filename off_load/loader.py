@@ -1,6 +1,7 @@
 
 import os
 import re
+import csv
 import json
 import pandas as pd
 
@@ -23,6 +24,14 @@ def datalake(local=LOCAL):
     import gridfs
     db = MongoClient(DB_ADDR)
     return gridfs.GridFS(db[DB_NAME])
+
+
+def _source(path, local):
+    """a local path, or the gridfs file whose name ends with path, as something pandas can read"""
+    if local:
+        return path
+    grid_out = datalake(local).find_one({'filename': {'$regex': path+'$'}})
+    return StringIO(grid_out.read().decode())
 
 
 # general loading functions
@@ -93,6 +102,10 @@ def augmentations(files=None, local=LOCAL, silent=True):
                     data += de_germeval([AUGS_BASEPATH+'/'+uid+'.txt'], local=True)
     
     return data
+
+# labels in the re-labeling files: the abusive class split into undirected profanity and targeted insults
+RELABELS = {'PROF': 'profanity', 'NONE': 'insult'}
+
 
 def relabel(files=None, local=LOCAL, silent=True):
     """
@@ -720,64 +733,46 @@ def en_hate4(files=None, local=LOCAL, silent=True):
 
         post={}
         post['text'] = text
-        post['label'] = label_str
+        post['label'] = RELABELS.get(label_str, label_str)
         data.append(post)
 
     return data
 
-"""
-# not in use, data classes not mapping well to the rest + not updated for fine grained data classes
-def en_delft(PATHS):
-    #https://github.com/kermitt2/delft/tree/master/data/sequenceLabelling/toxic
-    #files: train.csv + test: test.csv, test_labels.csv, len: 1114698
-    #PATHS (list): path to texts csv file, path to texts csv file, path to labels csv file
-    
+def en_delft(files=None, local=LOCAL, silent=True):
+    """
+    Jigsaw Toxic Comment Classification data, as distributed with DeLFT (Wikipedia talk page comments)
+    source: https://github.com/kermitt2/delft/tree/master/data/textClassification/toxic
+    files: train.csv, test.csv, test_labels.csv
+    classes: 1 if any of toxic, severe_toxic, obscene, threat, insult, identity_hate is set, else 0
+    test comments that weren't scored (labels -1) are skipped
+
+    arguments:
+    files: list of paths (local fs) or names (gridfs): train texts+labels, test texts, test labels -> default: see below
+    local: bool -> default: True, unless DATALAKE_ADDR is set
+    silent: bool -> default: True
+    """
+    if not files:
+        base = 'data/en/delft/data/textClassification/toxic/' if local else 'delft/data/textClassification/toxic/'
+        files = [base+'train.csv', base+'test.csv', base+'test_labels.csv']
+    classes = ['toxic', 'severe_toxic', 'obscene', 'threat', 'insult', 'identity_hate']
+
+    train_df = pd.read_csv(_source(files[0], local), delimiter=',', index_col=0)
+    test_df = pd.read_csv(_source(files[1], local), delimiter=',', index_col=0)
+    test_labels_df = pd.read_csv(_source(files[2], local), delimiter=',', index_col=0)
+
     data = []
-    train_df = pd.read_csv(PATHS[0], delimiter=',', index_col=0)
-    test_df = pd.read_csv(PATHS[1], delimiter=',', index_col=0)
-    test_labels_df = pd.read_csv(PATHS[2], delimiter=',', index_col=0)  # index = tweet_id
-    
-    for i, row in train_df.iterrows():
-        post={}
-        text = row.iloc[0]
-        #text = clean_str(text)
-        #text = text.replace('\n\n\n', '|LBR|')
-        #text = text.replace('\n\n', '|LBR|')
-        #text = text.replace('\n', '|LBR|')
-        if text == '':
-            print('empty string')
-            continue
-
-        post['text'] = text
-        post['label'] = int(1 in row.values)
-
-        # debug
-        #if post['label'] == 1:
-        #    print(post)
-
-        data.append(post)
-    
-    for i, row in test_labels_df.iterrows():
-        post={}
-        text = test_df.loc[i].values[0]
-        #text = clean_str(text)
-        if text == '':
-            print('empty string')
-            continue
-
-        post['text'] = text
-        labels = labels = row.values
-        post['label'] = int(1 in labels)
-
-        # debug
-        #if post['label'] == 1:
-        #    print(label)
-        #    print(post)
-
-        data.append(post)
-
+    for texts, labels in [(train_df, train_df), (test_df, test_labels_df)]:
+        for i, row in labels.iterrows():
+            values = row[classes]
+            if (values == -1).any():  # not scored
+                continue
+            text = str(texts.loc[i, 'comment_text']).strip()
+            if text == '':
+                if silent == False:
+                    print('empty string')
+                continue
+            data.append({'text': text, 'label': int((values == 1).any())})
     return data
-"""
 
 def en_offense19(files=None, local=LOCAL, silent=True):
     """
@@ -849,7 +844,7 @@ def en_offense19(files=None, local=LOCAL, silent=True):
 
         post={}
         post['text'] = text
-        post['label'] = label_str
+        post['label'] = RELABELS.get(label_str, label_str)
         data.append(post)
 
     return data
@@ -951,7 +946,7 @@ def en_offense20(files=None, local=LOCAL, silent=True):
 
         post={}
         post['text'] = text
-        post['label'] = label_str
+        post['label'] = RELABELS.get(label_str, label_str)
 
         data.append(post)
 
@@ -1146,74 +1141,35 @@ def en_malignant(files=None, local=LOCAL, silent=True):
 
     return data
 
-"""
-# not in use, data classes not mapping well to the rest
 def en_cad(files=None, local=LOCAL, silent=True):
-    # ContextualAbuseDataset
+    """
+    Contextual Abuse Dataset (CAD) v1.1, Reddit posts
+    source: https://doi.org/10.5281/zenodo.4881008 (data), https://github.com/dongpng/cad_naacl2021
+    files: cad_v1_1_train.tsv, cad_v1_1_dev.tsv, cad_v1_1_test.tsv
+    classes: Neutral, PersonDirectedAbuse, IdentityDirectedAbuse, AffiliationDirectedAbuse, CounterSpeech
+    posts can have several labels, joined by commas in sorted order (e.g. 'IdentityDirectedAbuse,PersonDirectedAbuse')
+    note: the abuse classes are defined in the context of a thread, which isn't part of the text
 
-    # files: cad_v1_1_train.tsv, cad_v1_1_dev.tsv, cad_v1_1_test.tsv, len total: 23417
-    # classes: Neutral, PersonDirectedAbuse, IdentityDirectedAbuse, AffiliationDirectedAbuse, CounterSpeech
-    # anm:
-    # - die 'abuse' klassen scheinen neutrale, insult und abuse/hate zu enthalten
-    #   - die neutralen bsp sind im kontext des threads evtl. abusive, der ist aber nicht abgebildet
-    #   - evtl. mit profanity clf trennen versuchen
-    # - die 'neutral' klasse enthält wiederum sehr rohe/unkultivierte aussagen
-
-    # arguments:
-    # files: list of paths (local fs) or names (gridfs) -> default: see below
-    # local: bool -> default: True, unless DATALAKE_ADDR is set
-    # silent: bool -> default: True
-
-    if local == False:
-        if not files:
-            files = ['ContextualAbuseDataset/data/cad_v1_1_train.tsv',
-                    'ContextualAbuseDataset/data/cad_v1_1_dev.tsv',
-                    'ContextualAbuseDataset/data/cad_v1_1_test.tsv']
-
-        fs = datalake(local)
-
-        query = {'filename': {'$regex': files[0]+'$'}} 
-        grid_out = fs.find_one(query)
-        f = StringIO(grid_out.read().decode())
-        train_df = pd.read_csv(f, delimiter='\t', index_col=0)
-        f.close()
-
-        query = {'filename': {'$regex': files[1]+'$'}} 
-        grid_out = fs.find_one(query)
-        f = StringIO(grid_out.read().decode())
-        dev_df = pd.read_csv(f, delimiter='\t', index_col=0)
-        f.close()
-
-        query = {'filename': {'$regex': files[2]+'$'}} 
-        grid_out = fs.find_one(query)
-        f = StringIO(grid_out.read().decode())
-        test_df = pd.read_csv(f, delimiter='\t', index_col=0)
-        f.close()
-
-    else:
-        if not files:
-            files = ['data/ContextualAbuseDataset/data/cad_v1_1_train.tsv',
-                    'data/ContextualAbuseDataset/data/cad_v1_1_dev.tsv',
-                    'data/ContextualAbuseDataset/data/cad_v1_1_test.tsv']
-        
-        train_df = pd.read_csv(files[0], delimiter='\t', index_col=0)
-        dev_df = pd.read_csv(files[0], delimiter='\t', index_col=0)
-        test_df = pd.read_csv(files[0], delimiter='\t', index_col=0)
+    arguments:
+    files: list of paths (local fs) or names (gridfs) -> default: see below
+    local: bool -> default: True, unless DATALAKE_ADDR is set
+    silent: bool -> default: True
+    """
+    if not files:
+        base = 'data/ContextualAbuseDataset/data/' if local else 'ContextualAbuseDataset/data/'
+        files = [base+'cad_v1_1_train.tsv', base+'cad_v1_1_dev.tsv', base+'cad_v1_1_test.tsv']
 
     data = []
-    for df in [train_df, dev_tf, test_df]:
+    for path in files:
+        df = pd.read_csv(_source(path, local), delimiter='\t', quoting=csv.QUOTE_NONE, keep_default_na=False)
         for i, row in df.iterrows():
-            text = row.iloc[1].rstrip()
-            label_str = row.iloc[2]
-            
-            post={}
-            post['text'] = text
-            post['label'] = label_str
-            
-            data.append(post)
-
+            text = str(row['text']).strip()
+            if text == '':
+                if silent == False:
+                    print('empty string')
+                continue
+            data.append({'text': text, 'label': row['labels']})
     return data
-"""
 
 def en_threat1(files=None, local=LOCAL, silent=True):
     """
@@ -1382,23 +1338,34 @@ def de_germeval(files=None, local=LOCAL, silent=True):
         f.close()
     return data
 
-"""
-# not in use, toxic language task not mapping well to the rest
-def de_germeval2021(paths):
-    # germeval 2021 
-    # files: GermEval21_TrainData.csv, GermEval21_TestData.csv
-    # 4190 bsp, classes: Sub1_Toxic (0/1) - andere: Sub2_Engaging, Sub3_FactClaiming
+def de_germeval2021(files=None, local=LOCAL, silent=True):
+    """
+    GermEval 2021, subtask 1 (toxic comments)
+    source: https://github.com/germeval2021toxic/SharedTask
+    files: GermEval21_TrainData.csv, GermEval21_TestData.csv, len: 4188
+    classes: 0 (not toxic), 1 (toxic)
+    the engaging and fact-claiming subtasks aren't returned
+
+    arguments:
+    files: list of paths (local fs) or names (gridfs) -> default: see below
+    local: bool -> default: True, unless DATALAKE_ADDR is set
+    silent: bool -> default: True
+    """
+    if not files:
+        base = 'data/de/GermEval2021/Data Sets/' if local else 'GermEval2021/Data Sets/'
+        files = [base+'GermEval21_TrainData.csv', base+'GermEval21_TestData.csv']
 
     data = []
-    for path in paths:
-        df = pd.read_csv(path, delimiter=',')
+    for path in files:
+        df = pd.read_csv(_source(path, local), delimiter=',')
         for i, row in df.iterrows():
-            post = {}
-            post['text'] = row['comment_text'].rstrip()
-            post['label'] = int(row['Sub1_Toxic'])
-            data.append(post)
+            text = str(row['comment_text']).strip()
+            if text == '':
+                if silent == False:
+                    print('empty string')
+                continue
+            data.append({'text': text, 'label': int(row['Sub1_Toxic'])})
     return data
-"""
 
 # spanish
 
