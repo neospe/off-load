@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "off-load"
-version = "0.3.1"
+version = "0.4.0"
 description = "Loaders for 43 hate speech and offensive language datasets in 18 languages, as lists of {'text', 'label'}"
 readme = "README.md"
 license = "MIT"
@@ -24,6 +24,7 @@ datalake = ["pymongo"]  # load from a MongoDB/gridFS data lake (DATALAKE_ADDR)
 
 [project.urls]
 Homepage = "https://github.com/neospe/off-load"
+Documentation = "https://off-load.readthedocs.io/"
 
 [tool.setuptools]
 packages = ["off_load"]
