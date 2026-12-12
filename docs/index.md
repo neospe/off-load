@@ -5,7 +5,7 @@
 Every loader reads a dataset in its original layout and returns the same thing: a list of
 `{'text': ..., 'label': ...}` dictionaries. Label mappings in `off_load.preproc` turn the
 datasets' own label names into shared classes, so corpora with different annotation schemes can be
-combined for training and evaluation.
+combined for training and evaluation. Background: [One interface for 43 hate speech datasets](https://neospe.github.io/notes/off-load/).
 
 ```python
 from off_load.loader import en_hate1

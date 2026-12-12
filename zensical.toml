@@ -54,6 +54,11 @@ link = "https://github.com/neospe/off-load"
 icon = "fontawesome/brands/python"
 link = "https://pypi.org/project/off-load/"
 
+[[project.extra.social]]
+icon = "lucide/notebook-pen"
+link = "https://neospe.github.io/"
+name = "Notes"
+
 [project.markdown_extensions]
 admonition = {}
 attr_list = {}
